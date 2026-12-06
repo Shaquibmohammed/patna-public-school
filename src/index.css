@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{@apply font-body text-ink bg-white antialiased}
+h1,h2,h3{@apply font-head}
+:focus-visible{outline:3px solid #f4a300;outline-offset:2px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker{animation:tick 40s linear infinite}.tickwrap:hover .ticker{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker{animation:none}*{transition-duration:.01ms!important}}

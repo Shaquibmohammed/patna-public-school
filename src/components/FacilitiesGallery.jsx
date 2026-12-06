@@ -1,0 +1,11 @@
+import {useState,useEffect} from 'react';import * as I from 'lucide-react';import Reveal,{Heading} from './Reveal';import {school} from '../data/schoolData';
+export default function FacilitiesGallery(){const G=school.gallery,[o,setO]=useState(null);
+useEffect(()=>{if(o===null)return;const f=e=>{if(e.key==='Escape')setO(null);if(e.key==='ArrowRight')setO(v=>(v+1)%G.length);if(e.key==='ArrowLeft')setO(v=>(v-1+G.length)%G.length)};window.addEventListener('keydown',f);return()=>window.removeEventListener('keydown',f)},[o]);
+return <section id="facilities" className="py-20"><div className="max-w-6xl mx-auto px-4"><Heading title="Campus & Facilities"/>
+<div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">{school.facilities.map(([ic,t,d],i)=>{const Ic=I[ic]||I.Building;return <Reveal key={t} delay={i*.06}><div className="h-full border border-tint rounded-xl p-6 bg-white hover:shadow-lg transition"><Ic className="text-gold" size={30}/><h3 className="mt-3 font-bold text-teal">{t}</h3><p className="mt-1 text-muted">{d}</p></div></Reveal>})}</div>
+<div className="mt-12 grid grid-cols-2 md:grid-cols-3 gap-3">{G.map(([u,c],i)=><button key={u} onClick={()=>setO(i)} aria-label={`Open photo: ${c}`} className="overflow-hidden rounded-xl group"><img src={u} alt={c} loading="lazy" className="h-40 md:h-56 w-full object-cover group-hover:scale-105 transition duration-500"/></button>)}</div></div>
+{o!==null&&<div role="dialog" aria-modal="true" aria-label="Photo viewer" className="fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-4" onClick={()=>setO(null)}>
+<button aria-label="Close" className="absolute top-4 right-4 text-white p-2" onClick={()=>setO(null)}><I.X size={32}/></button>
+<button aria-label="Previous photo" className="absolute left-3 text-white p-2" onClick={e=>{e.stopPropagation();setO((o-1+G.length)%G.length)}}><I.ChevronLeft size={40}/></button>
+<img src={G[o][0]} alt={G[o][1]} onClick={e=>e.stopPropagation()} className="max-h-[75vh] max-w-full rounded-lg"/><p className="mt-4 text-white">{G[o][1]} ({o+1}/{G.length})</p>
+<button aria-label="Next photo" className="absolute right-3 text-white p-2" onClick={e=>{e.stopPropagation();setO((o+1)%G.length)}}><I.ChevronRight size={40}/></button></div>}</section>}

@@ -1,0 +1,20 @@
+const img=(id)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=1200&q=70`;
+export const school={name:'Patna Public School',affiliation:'Affiliated with C.B.S.E, India | Gopalganj, Bihar',
+phone:'+91 90157 46959',phoneHref:'tel:+919015746959',whatsapp:'https://wa.me/919015746959',smsNumber:'+919015746959',
+email:'rgihtsourcehr1@gmail.com',formEndpoint:'https://formsubmit.co/ajax/rgihtsourcehr1@gmail.com',
+address:'Patna Public School, Main Road, Near Bus Stand, Gopalganj, Bihar 841428',hours:'Mon–Sat, 8:00 am – 2:00 pm',
+map:'https://maps.google.com/maps?q=Patna%20Public%20School%2C%20Gopalganj%2C%20Bihar&z=14&output=embed',
+aboutImage:img('photo-1503676260728-1c00da094a0b'),
+notices:['📢 Admissions open for session 2027–28: Nursery to Class XII','📝 Pre-Board examinations for Classes X & XII begin 12 January','🏆 Annual Sports Day on 24 January, parents are invited','🏖️ School remains closed on 26 January for Republic Day'],
+slides:[
+{t:'Learning that builds character',d:'A CBSE school where curiosity, discipline and kindness grow together, from Nursery to Class XII.',cta:'Apply for 2027–28',href:'#admission',primary:true,img:img('photo-1523050854058-8df90110c9f1')},
+{t:'Smart classrooms, hands-on labs',d:'Science, computer and language labs where every child learns by doing.',cta:'See our facilities',href:'#facilities',img:img('photo-1581726690015-c9861fa5057f')},
+{t:'Sports, music and the arts',d:'Cricket, football, athletics, dance and theatre, with trained coaches all year round.',cta:'About our school',href:'#about',img:img('photo-1461896836934-ffe607ba8211')},
+{t:'Outstanding board results',d:'Consistent 100% pass results in Class X and XII, with dedicated mentoring for every student.',cta:'View academics',href:'#academics',img:img('photo-1427504494785-3a9ca7044f45')}],
+stats:[['25+','Years of teaching'],['2,400','Students enrolled'],['120','Qualified teachers'],['1:25','Teacher–student ratio']],
+academics:[['Baby','Pre-Primary (Nursery–UKG)','Play-based learning, phonics, number sense and creative activities.'],['BookOpen','Primary (Classes I–V)','Strong foundation in English, Hindi, Maths, EVS and computer basics.'],['FlaskConical','Middle (Classes VI–VIII)','Science, Social Science and languages with projects and lab work.'],['PenLine','Secondary (Classes IX–X)','Board preparation, periodic tests and individual mentoring.'],['GraduationCap','Senior Secondary (XI–XII)','Science (PCM/PCB), Commerce and Humanities, with JEE/NEET/CUET guidance.']],
+facilities:[['Monitor','Computer lab','Modern systems with internet and coding classes from Class III.'],['FlaskConical','Science labs','Separate Physics, Chemistry and Biology laboratories.'],['Library','Library','Over 15,000 books, journals and a quiet reading room.'],['Bus','Transport','GPS-enabled buses with lady attendants on every route.'],['Trophy','Sports ground','Football, cricket, basketball and a 200 m track.'],['ShieldCheck','Safety','CCTV across the campus and verified staff and visitor entry.']],
+gallery:[[img('photo-1580582932707-520aed937b7b'),'Main school building'],[img('photo-1509062522246-3755977927d7'),'Classroom learning'],[img('photo-1532094349884-543bc11b234d'),'Science laboratory'],[img('photo-1481627834876-b7833e8f5570'),'Library reading room'],[img('photo-1517649763962-0c623066013b'),'Sports ground'],[img('photo-1544717305-2782549b5136'),'Computer lab']],
+steps:['Submit the enquiry form','Visit the school with documents','Interaction or entrance assessment','Fee payment and confirmation'],
+docs:['Birth certificate and Aadhaar of the child','Previous report card and Transfer Certificate (Class II onwards)','Four passport-size photographs','Address proof and parents’ ID'],
+classes:['Nursery','LKG','UKG',...'I II III IV V VI VII VIII IX X XI XII'.split(' ').map(c=>'Class '+c)]};

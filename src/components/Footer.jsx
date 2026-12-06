@@ -1,0 +1,6 @@
+import {Facebook,Instagram,Youtube,Twitter,MessageCircle} from 'lucide-react';import {school as s} from '../data/schoolData';
+export default function Footer(){const soc=[[Facebook,'Facebook','#'],[Instagram,'Instagram','#'],[Youtube,'YouTube','#'],[Twitter,'X','#'],[MessageCircle,'WhatsApp',s.whatsapp]];
+return <footer className="bg-teal-dark text-white/85 pb-24 md:pb-0"><div className="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-3 gap-8"><div><h3 className="font-head text-xl font-bold text-white">{s.name}</h3><p className="mt-2 text-sm">{s.affiliation}</p></div>
+<div><h3 className="font-bold text-gold mb-2">Quick Links</h3><ul className="space-y-1 text-sm">{[['About Us','#about'],['Academics','#academics'],['Facilities','#facilities'],['Admissions','#admission'],['Contact','#contact']].map(([l,h])=><li key={h}><a href={h} className="hover:text-gold">{l}</a></li>)}</ul></div>
+<div><h3 className="font-bold text-gold mb-2">Follow us</h3><div className="flex gap-3">{soc.map(([I,l,h])=><a key={l} href={h} aria-label={l} className="h-10 w-10 rounded-full bg-white/10 hover:bg-gold hover:text-teal-dark grid place-items-center"><I size={18}/></a>)}</div></div></div>
+<p className="border-t border-white/10 text-center text-sm py-4">© 2026 Patna Public School. All rights reserved.</p></footer>}

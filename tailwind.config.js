@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{teal:{DEFAULT:'#0f4c5c',dark:'#0a3541'},gold:{DEFAULT:'#f4a300',hover:'#ffb81f'},brick:{DEFAULT:'#b23a48',dark:'#8c2735'},tint:'#f6f8f9',ink:'#1b2a33',muted:'#5a6b75'},fontFamily:{head:['Bitter','serif'],body:['"Nunito Sans"','sans-serif']}}}};
